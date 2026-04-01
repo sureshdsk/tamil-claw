@@ -1,0 +1,14 @@
+{
+  "name": "tamil-claw",
+  "owner": {
+    "name": "sureshdsk",
+    "url": "https://github.com/sureshdsk"
+  },
+  "plugins": [
+    {
+      "name": "tamil-claw",
+      "source": "./",
+      "description": "Tamil spinner verbs for Claude Code — pure Tamil, local lingo, movie dialogs, and more"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "tanglish",
+  "displayName": "டங்க்லிஷ்",
+  "description": "Funny Tanglish action verbs in transliteration",
+  "verbs": [
+    "sutthuren",
+    "maathikkuren",
+    "pudunguren",
+    "urutturen",
+    "kalakkuren",
+    "mass katturen"
+  ]
+}
